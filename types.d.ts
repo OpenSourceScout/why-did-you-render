@@ -16,7 +16,7 @@ export interface ReasonForUpdate {
 export interface UpdateInfo {
   Component: React.Component;
   displayName: string;
-  prevProps: any;
+  prevProps: any; //Fixed this
   prevState: any;
   nextProps: any;
   nextState: any;
